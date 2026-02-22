@@ -13,7 +13,7 @@ public class Main {
         Map<Character, Long> gruped = StreamToGroup.groupByLetter(names);
         System.out.println(gruped);
 
-        ParallelTask tasks = new ParallelTasks();
+        ParallelTask tasks = new ParallelTask();
         try {
             List<Future<Integer>> results = tasks.executeTasks(tasks.createTasks());
             for (Future<Integer> future : results) {
@@ -30,11 +30,10 @@ public class Main {
         List<Integer> result4 = task24.process(numbers);
         System.out.println(result4);
 
-
+        List<Integer> numbers2 = List.of(1, 2, 3, 4, 5, 6);
+        FactorialService service = new FactorialService(4);
+        long sum = service.calculateSum(numbers2);
+        System.out.print(sum);
     }
 
-    List<Integer> numbers2 = List.of(1, 2, 3, 4, 5, 6);
-    FactorialService service = new FactorialService(4);
-    long sum = service.calculateSum(numbers2);
-    System.out.print(sum);
 }

@@ -20,7 +20,7 @@ public class ParallelTask {
                 .toList();
     }
 
-    public List<Future<Integer>> execurteTasks(List<Callable<Integer>> tasks) throws InterruptedException {
+    public List<Future<Integer>> executeTasks(List<Callable<Integer>> tasks) throws InterruptedException {
         return executor.invokeAll(tasks);
     }
 
