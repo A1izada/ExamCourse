@@ -5,7 +5,7 @@ import java.util.concurrent.Future;
 
 public class Main {
     public static void main(String[] args) {
-        List<Integer> nums = List.of(3, 10, 15, 20, 7, 8);
+        List<Integer> nums = List.of(3, 10, 15, 20, 7, 8);ß
         List<Integer> result = StremProcess.processNumber(nums);
         System.out.println(result);
 
